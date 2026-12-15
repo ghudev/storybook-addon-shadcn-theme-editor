@@ -20,7 +20,7 @@ then copy the result back into your `app.css`.
 
 ## Requirements
 
-- Storybook 10
+- Storybook 10 or 11
 - A theme defined as CSS custom properties in `:root` and `.dark`
   (the default for shadcn with Tailwind CSS v4)
 

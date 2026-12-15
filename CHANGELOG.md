@@ -5,6 +5,27 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-15
+
+### Added
+
+- Storybook 11 support. The addon now works with both Storybook 10 and 11
+  (peer dependency `storybook: ^10.0.0 || ^11.0.0`).
+
+### Changed
+
+- First stable release; no changes to the panel's features or the public API.
+
+## [0.2.1] - 2026-11-24
+
+### Changed
+
+- Package metadata (keywords and supported frameworks) adjusted to meet the Storybook
+  integration catalog requirements.
+- README screenshot updated; it no longer shows the removed **LCH** button.
+
+## [0.2.0] - 2026-11-18
+
 ### Changed
 
 - The colour swatch now opens a popover picker: a saturation/brightness field, hue and alpha

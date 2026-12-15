@@ -36,5 +36,5 @@ Please add a line to the `Unreleased` section of `CHANGELOG.md`.
 ## Releasing (maintainers)
 
 1. Update the version in `package.json` and move the `Unreleased` changelog entries under it.
-2. Commit, then tag: `git tag v0.2.0 && git push --follow-tags`.
+2. Commit, then tag: `git tag v1.0.0 && git push --follow-tags`.
 3. Create a GitHub release from the tag. The **Release** workflow publishes to npm.

@@ -21,3 +21,25 @@ jobs:
       - run: npm run build-storybook
       - name: Check package contents
         run: npm pack --dry-run
+
+  # The dev setup uses Storybook 11; this job keeps Storybook 10 (also supported) working.
+  storybook-10:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # npm cannot swap the Storybook peer set in place, so resolve fresh without the lockfile.
+      - name: Install with Storybook 10
+        run: |
+          npm pkg set devDependencies.storybook=^10.6.7 \
+            devDependencies.@storybook/html-vite=^10.6.7 \
+            devDependencies.eslint-plugin-storybook=^10.6.7
+          rm package-lock.json
+          npm install
+          npx storybook --version
+      # No typecheck here: the sources use Storybook 11 typings (see src/theming.ts).
+      - run: npm test
+      - run: npm run build
+      - run: npm run build-storybook

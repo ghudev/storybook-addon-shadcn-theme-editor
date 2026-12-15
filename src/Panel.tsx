@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { useChannel } from 'storybook/manager-api';
-import { useTheme } from 'storybook/theming';
+import { useTheme } from './theming';
 import {
   EVENTS,
   emptyTheme,

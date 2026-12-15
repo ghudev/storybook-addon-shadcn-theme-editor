@@ -1,5 +1,5 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { useTheme } from 'storybook/theming';
+import { useTheme } from './theming';
 import {
   clampRgb,
   convertColor,
